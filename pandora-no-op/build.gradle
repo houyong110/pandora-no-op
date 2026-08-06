@@ -1,7 +1,8 @@
 apply plugin: 'com.android.library'
 apply plugin: 'com.github.dcendents.android-maven'
 
-group='tech.linjiang'
+group = gradle.startParameter.projectProperties['group'] ?: System.getenv('GROUP') ?: 'tech.linjiang'
+version = gradle.startParameter.projectProperties['version'] ?: System.getenv('VERSION') ?: '2.1.1-houyong.1'
 
 android {
     compileSdkVersion versions.COMPILE_SDK
